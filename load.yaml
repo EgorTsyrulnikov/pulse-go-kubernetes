@@ -1,0 +1,15 @@
+apiVersion: batch/v1
+kind: Job
+metadata: {name: load-pulse}
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: driver
+        image: pulse-driver:v2
+        imagePullPolicy: Never
+        args: ["500","300","http://pulse/analyze"]
+        env:
+        - {name: GOMAXPROCS, value: "2"}

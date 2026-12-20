@@ -1,0 +1,12 @@
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+    - name: Prometheus
+      type: prometheus
+      url: http://mon-prometheus-server
+      access: proxy
+      isDefault: true
+sidecar:
+  dashboards:
+    enabled: false

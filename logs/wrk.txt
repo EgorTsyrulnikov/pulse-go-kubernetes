@@ -1,0 +1,14 @@
+Running 30s test @ http://pulse-api:8080/analyze
+  2 threads and 24 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    16.43ms   27.05ms 364.37ms   93.72%
+    Req/Sec     1.10k   421.68     2.75k    73.87%
+  Latency Distribution
+     50%   10.62ms
+     75%   18.55ms
+     90%   33.35ms
+     99%  150.76ms
+  65165 requests in 30.05s, 13.61MB read
+  Socket errors: connect 0, read 0, write 0, timeout 23
+Requests/sec:   2168.19
+Transfer/sec:    463.74KB

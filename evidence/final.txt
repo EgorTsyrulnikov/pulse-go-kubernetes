@@ -1,0 +1,16 @@
+NAME                                                 READY   STATUS      RESTARTS   AGE
+pod/edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   1/1     Running     0          13m
+pod/load-peak-pmtbp                                  0/1     Completed   0          56s
+pod/load-sustained-6shbf                             0/1     Completed   0          6m10s
+pod/mon-alertmanager-0                               1/1     Running     0          12m
+pod/mon-prometheus-server-58f95fddf-nwmdw            1/1     Running     0          12m
+pod/pulse-fc45c8cdb-bkqz4                            1/1     Running     0          5m51s
+pod/pulse-fc45c8cdb-cq9pn                            1/1     Running     0          9m22s
+pod/pulse-fc45c8cdb-gc6z5                            1/1     Running     0          5m36s
+pod/pulse-fc45c8cdb-nwptd                            1/1     Running     0          5m51s
+pod/pulse-fc45c8cdb-p5cpm                            1/1     Running     0          9m22s
+pod/redis-master-0                                   1/1     Running     0          12m
+pod/ui-grafana-d4fb79b77-jntxg                       1/1     Running     0          12m
+
+NAME                                        REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 263%/70%   2         5         5          9m27s

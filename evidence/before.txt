@@ -1,0 +1,10 @@
+NAME                                             CPU(cores)   MEMORY(bytes)   
+edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   1m           28Mi            
+mon-alertmanager-0                               1m           13Mi            
+mon-prometheus-server-58f95fddf-nwmdw            2m           21Mi            
+pulse-fc45c8cdb-cq9pn                            8m           5Mi             
+pulse-fc45c8cdb-p5cpm                            8m           9Mi             
+redis-master-0                                   22m          9Mi             
+ui-grafana-d4fb79b77-jntxg                       6m           216Mi           
+NAME    REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+pulse   Deployment/pulse   cpu: 32%/70%   2         5         2          3m17s

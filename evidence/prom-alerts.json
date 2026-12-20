@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"PulseAnomalies","severity":"warning"},"annotations":{"summary":"More than five anomalies per minute"},"state":"firing","activeAt":"2026-12-20T16:55:48.930668506Z","value":"2.9123266e+02"}]}}

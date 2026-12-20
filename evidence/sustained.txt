@@ -1,0 +1,8 @@
+minute=1 success=29999 cache_headers=0
+minute=2 success=59999 cache_headers=0
+minute=3 success=89998 cache_headers=0
+minute=4 success=119999 cache_headers=0
+minute=5 success=149970 cache_headers=0
+mean_ms=10.3222
+target=500 seconds=300.078 sent=150000 ok=150000 cache_headers=0
+RPS=499.87 success=100.000% p50=1.380 p95=49.155 p99=145.920 ms

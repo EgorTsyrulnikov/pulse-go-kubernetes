@@ -1,0 +1,18 @@
+server:
+  persistentVolume:
+    enabled: false
+  global:
+    scrape_interval: 10s
+    evaluation_interval: 10s
+alertmanager:
+  persistence:
+    enabled: false
+serverFiles:
+  alerting_rules.yml:
+    groups:
+    - name: pulse
+      rules:
+      - alert: PulseAnomalies
+        expr: sum(increase(pulse_anomalies_total[1m])) > 5
+        labels: {severity: warning}
+        annotations: {summary: "More than five anomalies per minute"}

@@ -1,0 +1,9 @@
+=== RUN   TestWindow
+    main_test.go:20: {{0 0 501} 500 0 0 true true}
+--- PASS: TestWindow (0.00s)
+=== RUN   TestStream
+    main_test.go:53: normal=9934 hits=8937 accuracy=89.96% FP=377 FPR=3.80% TP=66/66
+--- PASS: TestStream (0.01s)
+PASS
+ok  	pulse	4.199s
+?   	pulse/load	[no test files]

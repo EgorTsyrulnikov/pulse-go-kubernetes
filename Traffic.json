@@ -1,0 +1,45 @@
+{
+  "title": "Pulse / Traffic",
+  "schemaVersion": 39,
+  "refresh": "10s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "RPS",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(pulse_events_total[1m]))"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "p95 ms",
+      "type": "timeseries",
+      "gridPos": {
+        "x": 0,
+        "y": 10,
+        "w": 24,
+        "h": 10
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "1000 * histogram_quantile(0.95,sum by(le)(rate(pulse_seconds_bucket[1m])))"
+        }
+      ]
+    }
+  ]
+}

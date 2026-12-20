@@ -1,0 +1,4 @@
+pulse-api
+*.exe
+*.prof
+load/driver

@@ -1,0 +1,21 @@
+File: pulse-api
+Build ID: 72a41170b7c548bbefcf586ee98d20f57210fb5a
+Type: cpu
+Time: 2026-12-20 18:07:53 MSK
+Duration: 12.03s, Total samples = 6.54s (54.38%)
+Showing nodes accounting for 4.42s, 67.58% of 6.54s total
+Dropped 326 nodes (cum <= 0.03s)
+Showing top 12 nodes out of 221
+      flat  flat%   sum%        cum   cum%
+     2.98s 45.57% 45.57%      2.98s 45.57%  internal/runtime/syscall/linux.Syscall6
+     0.80s 12.23% 57.80%      0.80s 12.23%  runtime.futex
+     0.10s  1.53% 59.33%      0.10s  1.53%  runtime.asyncPreempt
+     0.10s  1.53% 60.86%      0.10s  1.53%  runtime.write1
+     0.07s  1.07% 61.93%      0.07s  1.07%  runtime.memclrNoHeapPointers
+     0.06s  0.92% 62.84%      0.37s  5.66%  runtime.mallocgc
+     0.06s  0.92% 63.76%      0.06s  0.92%  runtime.nanotime (inline)
+     0.06s  0.92% 64.68%      0.06s  0.92%  runtime.nextFreeFast (inline)
+     0.05s  0.76% 65.44%      0.05s  0.76%  internal/runtime/maps.(*ctrlGroup).setEmpty
+     0.05s  0.76% 66.21%      0.98s 14.98%  runtime.findRunnable
+     0.05s  0.76% 66.97%      0.05s  0.76%  runtime.findfunc
+     0.04s  0.61% 67.58%      0.04s  0.61%  net.(*OpError).Timeout

@@ -1,0 +1,138 @@
+Sun Dec 20 17:00:47 UTC 2026
+NAME                                        REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 136%/70%   2         5         5          8m32s
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/edge-ingress-nginx-controller   1/1     1            1           12m
+deployment.apps/mon-prometheus-server           1/1     1            1           12m
+deployment.apps/pulse                           5/5     5            5           8m32s
+deployment.apps/ui-grafana                      1/1     1            1           11m
+
+NAME                                                 READY   STATUS              RESTARTS   AGE
+pod/edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   1/1     Running             0          12m
+pod/load-peak-pmtbp                                  0/1     ContainerCreating   0          1s
+pod/load-sustained-6shbf                             0/1     Completed           0          5m15s
+pod/mon-alertmanager-0                               1/1     Running             0          12m
+pod/mon-prometheus-server-58f95fddf-nwmdw            1/1     Running             0          12m
+pod/pulse-fc45c8cdb-bkqz4                            1/1     Running             0          4m56s
+pod/pulse-fc45c8cdb-cq9pn                            1/1     Running             0          8m27s
+pod/pulse-fc45c8cdb-gc6z5                            1/1     Running             0          4m41s
+pod/pulse-fc45c8cdb-nwptd                            1/1     Running             0          4m56s
+pod/pulse-fc45c8cdb-p5cpm                            1/1     Running             0          8m27s
+pod/redis-master-0                                   1/1     Running             0          11m
+pod/ui-grafana-d4fb79b77-jntxg                       1/1     Running             0          11m
+NAME                                             CPU(cores)   MEMORY(bytes)   
+edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   43m          29Mi            
+mon-alertmanager-0                               1m           13Mi            
+mon-prometheus-server-58f95fddf-nwmdw            3m           29Mi            
+pulse-fc45c8cdb-bkqz4                            27m          7Mi             
+pulse-fc45c8cdb-cq9pn                            35m          7Mi             
+pulse-fc45c8cdb-gc6z5                            19m          7Mi             
+pulse-fc45c8cdb-nwptd                            22m          7Mi             
+pulse-fc45c8cdb-p5cpm                            36m          11Mi            
+redis-master-0                                   37m          14Mi            
+ui-grafana-d4fb79b77-jntxg                       10m          213Mi           
+Sun Dec 20 17:01:00 UTC 2026
+NAME                                        REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 111%/70%   2         5         5          8m44s
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/edge-ingress-nginx-controller   1/1     1            1           12m
+deployment.apps/mon-prometheus-server           1/1     1            1           12m
+deployment.apps/pulse                           5/5     5            5           8m44s
+deployment.apps/ui-grafana                      1/1     1            1           12m
+
+NAME                                                 READY   STATUS      RESTARTS   AGE
+pod/edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   1/1     Running     0          12m
+pod/load-peak-pmtbp                                  1/1     Running     0          13s
+pod/load-sustained-6shbf                             0/1     Completed   0          5m27s
+pod/mon-alertmanager-0                               1/1     Running     0          12m
+pod/mon-prometheus-server-58f95fddf-nwmdw            1/1     Running     0          12m
+pod/pulse-fc45c8cdb-bkqz4                            1/1     Running     0          5m8s
+pod/pulse-fc45c8cdb-cq9pn                            1/1     Running     0          8m39s
+pod/pulse-fc45c8cdb-gc6z5                            1/1     Running     0          4m53s
+pod/pulse-fc45c8cdb-nwptd                            1/1     Running     0          5m8s
+pod/pulse-fc45c8cdb-p5cpm                            1/1     Running     0          8m39s
+pod/redis-master-0                                   1/1     Running     0          12m
+pod/ui-grafana-d4fb79b77-jntxg                       1/1     Running     0          12m
+NAME                                             CPU(cores)   MEMORY(bytes)   
+edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   149m         29Mi            
+load-peak-pmtbp                                  220m         8Mi             
+mon-alertmanager-0                               1m           13Mi            
+mon-prometheus-server-58f95fddf-nwmdw            2m           29Mi            
+pulse-fc45c8cdb-bkqz4                            24m          7Mi             
+pulse-fc45c8cdb-cq9pn                            6m           7Mi             
+pulse-fc45c8cdb-gc6z5                            35m          7Mi             
+pulse-fc45c8cdb-nwptd                            22m          7Mi             
+pulse-fc45c8cdb-p5cpm                            19m          11Mi            
+redis-master-0                                   37m          14Mi            
+ui-grafana-d4fb79b77-jntxg                       9m           213Mi           
+Sun Dec 20 17:01:12 UTC 2026
+NAME                                        REFERENCE          TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 84%/70%   2         5         5          8m57s
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/edge-ingress-nginx-controller   1/1     1            1           12m
+deployment.apps/mon-prometheus-server           1/1     1            1           12m
+deployment.apps/pulse                           5/5     5            5           8m57s
+deployment.apps/ui-grafana                      1/1     1            1           12m
+
+NAME                                                 READY   STATUS      RESTARTS   AGE
+pod/edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   1/1     Running     0          12m
+pod/load-peak-pmtbp                                  1/1     Running     0          26s
+pod/load-sustained-6shbf                             0/1     Completed   0          5m40s
+pod/mon-alertmanager-0                               1/1     Running     0          12m
+pod/mon-prometheus-server-58f95fddf-nwmdw            1/1     Running     0          12m
+pod/pulse-fc45c8cdb-bkqz4                            1/1     Running     0          5m21s
+pod/pulse-fc45c8cdb-cq9pn                            1/1     Running     0          8m52s
+pod/pulse-fc45c8cdb-gc6z5                            1/1     Running     0          5m6s
+pod/pulse-fc45c8cdb-nwptd                            1/1     Running     0          5m21s
+pod/pulse-fc45c8cdb-p5cpm                            1/1     Running     0          8m52s
+pod/redis-master-0                                   1/1     Running     0          12m
+pod/ui-grafana-d4fb79b77-jntxg                       1/1     Running     0          12m
+NAME                                             CPU(cores)   MEMORY(bytes)   
+edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   149m         29Mi            
+load-peak-pmtbp                                  220m         8Mi             
+mon-alertmanager-0                               1m           13Mi            
+mon-prometheus-server-58f95fddf-nwmdw            2m           29Mi            
+pulse-fc45c8cdb-bkqz4                            24m          7Mi             
+pulse-fc45c8cdb-cq9pn                            6m           7Mi             
+pulse-fc45c8cdb-gc6z5                            35m          7Mi             
+pulse-fc45c8cdb-nwptd                            22m          7Mi             
+pulse-fc45c8cdb-p5cpm                            19m          11Mi            
+redis-master-0                                   37m          14Mi            
+ui-grafana-d4fb79b77-jntxg                       9m           213Mi           
+Sun Dec 20 17:01:25 UTC 2026
+NAME                                        REFERENCE          TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/pulse   Deployment/pulse   cpu: 257%/70%   2         5         5          9m9s
+
+NAME                                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/edge-ingress-nginx-controller   1/1     1            1           12m
+deployment.apps/mon-prometheus-server           1/1     1            1           12m
+deployment.apps/pulse                           5/5     5            5           9m9s
+deployment.apps/ui-grafana                      1/1     1            1           12m
+
+NAME                                                 READY   STATUS      RESTARTS   AGE
+pod/edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   1/1     Running     0          12m
+pod/load-peak-pmtbp                                  0/1     Completed   0          38s
+pod/load-sustained-6shbf                             0/1     Completed   0          5m52s
+pod/mon-alertmanager-0                               1/1     Running     0          12m
+pod/mon-prometheus-server-58f95fddf-nwmdw            1/1     Running     0          12m
+pod/pulse-fc45c8cdb-bkqz4                            1/1     Running     0          5m33s
+pod/pulse-fc45c8cdb-cq9pn                            1/1     Running     0          9m4s
+pod/pulse-fc45c8cdb-gc6z5                            1/1     Running     0          5m18s
+pod/pulse-fc45c8cdb-nwptd                            1/1     Running     0          5m33s
+pod/pulse-fc45c8cdb-p5cpm                            1/1     Running     0          9m4s
+pod/redis-master-0                                   1/1     Running     0          12m
+pod/ui-grafana-d4fb79b77-jntxg                       1/1     Running     0          12m
+NAME                                             CPU(cores)   MEMORY(bytes)   
+edge-ingress-nginx-controller-7b8c5b69d7-9vj5c   281m         29Mi            
+mon-alertmanager-0                               1m           13Mi            
+mon-prometheus-server-58f95fddf-nwmdw            3m           29Mi            
+pulse-fc45c8cdb-bkqz4                            71m          7Mi             
+pulse-fc45c8cdb-cq9pn                            68m          8Mi             
+pulse-fc45c8cdb-gc6z5                            67m          7Mi             
+pulse-fc45c8cdb-nwptd                            48m          7Mi             
+pulse-fc45c8cdb-p5cpm                            68m          11Mi            
+redis-master-0                                   39m          14Mi            
+ui-grafana-d4fb79b77-jntxg                       10m          213Mi           

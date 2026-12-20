@@ -1,0 +1,3 @@
+NAME           STATUS   ROLES           AGE   VERSION
+controlplane   Ready    control-plane   15d   v1.37.1
+node01         Ready    <none>          15d   v1.37.1

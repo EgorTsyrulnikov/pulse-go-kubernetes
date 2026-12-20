@@ -1,0 +1,59 @@
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+  image:
+    repository: prom/alertmanager
+    tag: v0.27.0
+  extraArgs:
+    cluster.listen-address: ""
+kube-state-metrics:
+  enabled: false
+prometheus-node-exporter:
+  enabled: false
+prometheus-pushgateway:
+  enabled: false
+configmapReload:
+  prometheus:
+    enabled: false
+server:
+  image:
+    repository: prom/prometheus
+    tag: v2.55.1
+  retention: 1h
+  extraFlags:
+    - web.enable-lifecycle
+    - storage.tsdb.wal-compression
+  env:
+    - name: GOMAXPROCS
+      value: "2"
+  resources:
+    requests: {cpu: 20m, memory: 64Mi}
+  service:
+    type: NodePort
+    nodePort: 30090
+serverFiles:
+  prometheus.yml:
+    scrape_configs:
+    - job_name: pulse
+      kubernetes_sd_configs:
+      - role: pod
+        namespaces:
+          names: [default]
+      relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app]
+        regex: pulse
+        action: keep
+      - source_labels: [__meta_kubernetes_pod_name]
+        target_label: pod
+scrapeConfigs:
+  prometheus: {enabled: false}
+  kubernetes-api-servers: {enabled: false}
+  kubernetes-nodes: {enabled: false}
+  kubernetes-nodes-cadvisor: {enabled: false}
+  kubernetes-service-endpoints: {enabled: false}
+  kubernetes-service-endpoints-slow: {enabled: false}
+  prometheus-pushgateway: {enabled: false}
+  kubernetes-services: {enabled: false}
+  kubernetes-pods: {enabled: false}
+  kubernetes-pods-slow: {enabled: false}

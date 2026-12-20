@@ -1,0 +1,3 @@
+mean_ms=15.3804
+target=1500 seconds=30.010 sent=45000 ok=45000 cache_headers=0
+RPS=1499.51 success=100.000% p50=9.342 p95=49.947 p99=104.695 ms
