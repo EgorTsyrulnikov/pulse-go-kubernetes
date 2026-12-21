@@ -1,6 +1,6 @@
 # Pulse. Анализ телеметрии на Go
 
-Цырульников Егор
+Егор Цырульников
 
 [Отчёт](Report.pdf) · [Презентация PowerPoint](Slides.pptx) · [Презентация PDF](Slides.pdf)
 
