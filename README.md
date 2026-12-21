@@ -1,6 +1,10 @@
 # Pulse. Анализ телеметрии на Go
 
-В Report.pdf описана работа, в Slides.pdf собраны материалы для защиты. В evidence лежат журналы и снимки реального стенда Killercoda. В logs находятся исходные данные локального сравнения кэша и профилирования.
+Цырульников Егор
+
+[Отчёт](Report.pdf) · [Презентация PowerPoint](Slides.pptx) · [Презентация PDF](Slides.pdf)
+
+В evidence лежат журналы и снимки реального стенда Killercoda. В logs находятся исходные данные локального сравнения кэша и профилирования.
 
 ## Повторение в Killercoda
 Открыть https://killercoda.com/playgrounds/scenario/kubernetes и загрузить через Editor архив Killercoda-src.tar.gz в /root. В новой лаборатории на controlplane выполнить
